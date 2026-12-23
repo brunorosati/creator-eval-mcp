@@ -1,0 +1,26 @@
+{
+  "design-lab": {
+    "platform": "instagram",
+    "campaign_creator_count": 50,
+    "campaign_unique_reach": 11400000,
+    "campaign_engagements": 328000,
+    "observed_campaign_views": null,
+    "view_count_qualifier": null
+  },
+  "shadow-of-mordor": {
+    "platform": "youtube",
+    "campaign_creator_count": null,
+    "campaign_unique_reach": null,
+    "campaign_engagements": null,
+    "observed_campaign_views": 5500000,
+    "view_count_qualifier": "more_than"
+  },
+  "xbox-one": {
+    "platform": "youtube",
+    "campaign_creator_count": null,
+    "campaign_unique_reach": null,
+    "campaign_engagements": null,
+    "observed_campaign_views": null,
+    "view_count_qualifier": null
+  }
+}
