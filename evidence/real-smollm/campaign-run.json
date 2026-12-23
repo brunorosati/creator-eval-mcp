@@ -1,0 +1,131 @@
+{
+  "time_utc": "2026-12-23T14:46:49.901788+00:00",
+  "backend": "cpu",
+  "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "input_sha256": "b252b9372db78418f2f6463958dc4b38775633acdc72da7c1c474d321b1ecfe7",
+  "gold_sha256": "6dc0957622ff4a661fc6c9845b26ef542d8df6536f777131c4cffa3ed5ff3508",
+  "workflow_run": "51359843398",
+  "commit": "6a79e718c4d46aed14eb2c2275a2d74a4809de47",
+  "rows": [
+    {
+      "id": "design-lab",
+      "variant": "minimal",
+      "prompt_sha256": "86e7241a9812c68838f7130155af9361435d3c1441b85788f76ed4077a3d4116",
+      "raw": "{\n  \"platform\": \"instagram\",\n  \"campaign_creator_count\": 50,\n  \"campaign_unique_reach\": 11400000,\n  \"campaign_engagements\": 328000,\n  \"observed_campaign_views\": null,\n  \"view_count_qualifier\": null\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 166,
+      "output_tokens": 82,
+      "latency_ms": 19968,
+      "valid": true,
+      "correct_fields": 6,
+      "mismatches": []
+    },
+    {
+      "id": "design-lab",
+      "variant": "rubric",
+      "prompt_sha256": "be0bc1964385f93df9e699a1dfe280cf77b4139411cb64525a66ef9633720afe",
+      "raw": "{\n  \"platform\": \"instagram\",\n  \"campaign_creator_count\": 50,\n  \"campaign_unique_reach\": 11400000,\n  \"campaign_engagements\": 328000,\n  \"observed_campaign_views\": 11400000,\n  \"view_count_qualifier\": \"at_least\"\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 220,
+      "output_tokens": 94,
+      "latency_ms": 23735,
+      "valid": true,
+      "correct_fields": 4,
+      "mismatches": [
+        "observed_campaign_views",
+        "view_count_qualifier"
+      ]
+    },
+    {
+      "id": "shadow-of-mordor",
+      "variant": "minimal",
+      "prompt_sha256": "f4acccba8fb7988a867515ecb45c5415b7dbaabe2705af54ab383e68310a9603",
+      "raw": "{\n  \"platform\": \"youtube\",\n  \"campaign_creator_count\": 10,\n  \"campaign_unique_reach\": 5500000,\n  \"campaign_engagements\": 5500000,\n  \"observed_campaign_views\": 5500000,\n  \"view_count_qualifier\": \"at_least\"\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 158,
+      "output_tokens": 92,
+      "latency_ms": 22283,
+      "valid": true,
+      "correct_fields": 2,
+      "mismatches": [
+        "campaign_creator_count",
+        "campaign_unique_reach",
+        "campaign_engagements",
+        "view_count_qualifier"
+      ]
+    },
+    {
+      "id": "shadow-of-mordor",
+      "variant": "rubric",
+      "prompt_sha256": "87141f3a40f10dd3dc07e805c0d7ee514c3d5c34d4415f99c2142d70a6e6148b",
+      "raw": "{\n  \"platform\": \"youtube\",\n  \"campaign_creator_count\": 1,\n  \"campaign_unique_reach\": 5500000,\n  \"campaign_engagements\": 5500000,\n  \"observed_campaign_views\": 5500000,\n  \"view_count_qualifier\": \"at_least\"\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 212,
+      "output_tokens": 91,
+      "latency_ms": 22873,
+      "valid": true,
+      "correct_fields": 2,
+      "mismatches": [
+        "campaign_creator_count",
+        "campaign_unique_reach",
+        "campaign_engagements",
+        "view_count_qualifier"
+      ]
+    },
+    {
+      "id": "xbox-one",
+      "variant": "minimal",
+      "prompt_sha256": "6363e4ed1ab1e040d408c66e39588bb65cbc8463a82486e49cd9b91b1b6f6d11",
+      "raw": "{\n  \"platform\": \"youtube\",\n  \"campaign_creator_count\": 2,\n  \"campaign_unique_reach\": 19000000,\n  \"campaign_engagements\": 250000,\n  \"observed_campaign_views\": 250000,\n  \"view_count_qualifier\": \"at_least\"\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 186,
+      "output_tokens": 90,
+      "latency_ms": 22169,
+      "valid": true,
+      "correct_fields": 1,
+      "mismatches": [
+        "campaign_creator_count",
+        "campaign_unique_reach",
+        "campaign_engagements",
+        "observed_campaign_views",
+        "view_count_qualifier"
+      ]
+    },
+    {
+      "id": "xbox-one",
+      "variant": "rubric",
+      "prompt_sha256": "cf5240ce060edc98e6642e989910ded15afa04d4b7c2a32b14a70280d5e80af4",
+      "raw": "{\n  \"platform\": \"youtube\",\n  \"campaign_creator_count\": 2,\n  \"campaign_unique_reach\": 10800000,\n  \"campaign_engagements\": 3300000,\n  \"observed_campaign_views\": 19000000,\n  \"view_count_qualifier\": \"at_least\"\n}",
+      "model_returned": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "input_tokens": 240,
+      "output_tokens": 93,
+      "latency_ms": 23597,
+      "valid": true,
+      "correct_fields": 1,
+      "mismatches": [
+        "campaign_creator_count",
+        "campaign_unique_reach",
+        "campaign_engagements",
+        "observed_campaign_views",
+        "view_count_qualifier"
+      ]
+    }
+  ],
+  "summary": {
+    "minimal": {
+      "requests": 3,
+      "valid_json_records": 3,
+      "exact_records": 1,
+      "correct_fields": 9,
+      "field_count": 18
+    },
+    "rubric": {
+      "requests": 3,
+      "valid_json_records": 3,
+      "exact_records": 0,
+      "correct_fields": 7,
+      "field_count": 18
+    }
+  }
+}
