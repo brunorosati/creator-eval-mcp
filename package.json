@@ -1,0 +1,21 @@
+{
+  "name": "creator-eval-mcp",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.mjs",
+    "eval": "node src/eval.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "stdio": "node src/stdio.mjs",
+    "compare": "node --env-file-if-exists=.env scripts/paired.mjs",
+    "check:client": "node scripts/client-check.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3"
+  }
+}

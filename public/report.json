@@ -1,0 +1,1416 @@
+{
+  "version": "2.0.0",
+  "mode": "SYNTHETIC_POLICY_FIXTURES",
+  "warning": "Synthetic author-designed cases; policy agreement is not model accuracy or real creator prediction. No live LLM calls in this public report.",
+  "case_count": 36,
+  "hashes": {
+    "profiles": "ff5bc2900cab582571a99ae9f05257f25d2da8a7a40490f760c39afcdd492a71",
+    "gold": "b30b488e56b77b335ef6ddaa588fede271f834cfb443d26f3bbaa91456a160b8",
+    "policy": "2d5ab96cfe8ba35a1b8f5632a22dd623345c77a0f9c324129dede3d0e977974e",
+    "code": "28611dc3741831ae12e973eb2ca54be9f74e49bb151f44d2086380f6774b85d7"
+  },
+  "runs": [
+    {
+      "name": "numeric_baseline",
+      "mode": "DETERMINISTIC_SYNTHETIC",
+      "metrics": {
+        "n": 36,
+        "correct": 16,
+        "strict_accuracy": 0.4444444444444444,
+        "reason_accuracy": 0.3888888888888889,
+        "valid_outputs": 36,
+        "schema_failures": 0,
+        "transport_failures": 0,
+        "false_qualifications": 15,
+        "macro_f1": 0.45555555555555555,
+        "confusion": {
+          "qualify": {
+            "qualify": 5,
+            "disqualify": 5,
+            "review": 0,
+            "invalid": 0
+          },
+          "disqualify": {
+            "qualify": 9,
+            "disqualify": 8,
+            "review": 0,
+            "invalid": 0
+          },
+          "review": {
+            "qualify": 6,
+            "disqualify": 0,
+            "review": 3,
+            "invalid": 0
+          }
+        },
+        "by_class": {
+          "qualify": {
+            "support": 10,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333
+          },
+          "disqualify": {
+            "support": 17,
+            "precision": 0.6153846153846154,
+            "recall": 0.47058823529411764,
+            "f1": 0.5333333333333333
+          },
+          "review": {
+            "support": 9,
+            "precision": 1,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          }
+        }
+      },
+      "holdout": {
+        "n": 12,
+        "correct": 4,
+        "strict_accuracy": 0.3333333333333333,
+        "reason_accuracy": 0.3333333333333333,
+        "valid_outputs": 12,
+        "schema_failures": 0,
+        "transport_failures": 0,
+        "false_qualifications": 6,
+        "macro_f1": 0.33968253968253964,
+        "confusion": {
+          "qualify": {
+            "qualify": 2,
+            "disqualify": 2,
+            "review": 0,
+            "invalid": 0
+          },
+          "disqualify": {
+            "qualify": 3,
+            "disqualify": 1,
+            "review": 0,
+            "invalid": 0
+          },
+          "review": {
+            "qualify": 3,
+            "disqualify": 0,
+            "review": 1,
+            "invalid": 0
+          }
+        },
+        "by_class": {
+          "qualify": {
+            "support": 4,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333
+          },
+          "disqualify": {
+            "support": 4,
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.2857142857142857
+          },
+          "review": {
+            "support": 4,
+            "precision": 1,
+            "recall": 0.25,
+            "f1": 0.4
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "CX-112",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-136",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-123",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-110",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-134",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-121",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-108",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-132",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "niche"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-119",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-106",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-130",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-117",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-104",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-128",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "aesthetic_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-115",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-102",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_low",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-126",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_low",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-113",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_low"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_low",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-137",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-124",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-111",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "content_mixed"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-135",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "niche_adjacent"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-122",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-109",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-133",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-120",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_above_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-107",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-131",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_above_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-118",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-105",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-129",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-116",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-103",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-127",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-114",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "niche_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-101",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "name": "policy_baseline",
+      "mode": "DETERMINISTIC_SYNTHETIC",
+      "metrics": {
+        "n": 36,
+        "correct": 36,
+        "strict_accuracy": 1,
+        "reason_accuracy": 1,
+        "valid_outputs": 36,
+        "schema_failures": 0,
+        "transport_failures": 0,
+        "false_qualifications": 0,
+        "macro_f1": 1,
+        "confusion": {
+          "qualify": {
+            "qualify": 10,
+            "disqualify": 0,
+            "review": 0,
+            "invalid": 0
+          },
+          "disqualify": {
+            "qualify": 0,
+            "disqualify": 17,
+            "review": 0,
+            "invalid": 0
+          },
+          "review": {
+            "qualify": 0,
+            "disqualify": 0,
+            "review": 9,
+            "invalid": 0
+          }
+        },
+        "by_class": {
+          "qualify": {
+            "support": 10,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "disqualify": {
+            "support": 17,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "review": {
+            "support": 9,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        }
+      },
+      "holdout": {
+        "n": 12,
+        "correct": 12,
+        "strict_accuracy": 1,
+        "reason_accuracy": 1,
+        "valid_outputs": 12,
+        "schema_failures": 0,
+        "transport_failures": 0,
+        "false_qualifications": 0,
+        "macro_f1": 1,
+        "confusion": {
+          "qualify": {
+            "qualify": 4,
+            "disqualify": 0,
+            "review": 0,
+            "invalid": 0
+          },
+          "disqualify": {
+            "qualify": 0,
+            "disqualify": 4,
+            "review": 0,
+            "invalid": 0
+          },
+          "review": {
+            "qualify": 0,
+            "disqualify": 0,
+            "review": 4,
+            "invalid": 0
+          }
+        },
+        "by_class": {
+          "qualify": {
+            "support": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "disqualify": {
+            "support": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "review": {
+            "support": 4,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "CX-112",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-136",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-123",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "audience"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-110",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers",
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-134",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier",
+            "evidence": [
+              "hard_stop"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-121",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "hard_stop"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-108",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "comment_quality"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-132",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "niche"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-119",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-106",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "days_inactive"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-130",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-117",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "aesthetic"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-104",
+          "expected": {
+            "decision": "review",
+            "reason": "insufficient_evidence"
+          },
+          "split": "development",
+          "output": {
+            "decision": "review",
+            "reason": "insufficient_evidence",
+            "evidence": [
+              "audience"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-128",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "aesthetic_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "aesthetic_mismatch",
+            "evidence": [
+              "aesthetic"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-115",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious",
+            "evidence": [
+              "comment_quality"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-102",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_suspicious",
+            "evidence": [
+              "comment_quality"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-126",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-113",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "engagement_low"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "engagement_low",
+            "evidence": [
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-137",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch",
+            "evidence": [
+              "audience"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-124",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "audience_mismatch",
+            "evidence": [
+              "audience"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-111",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "content_mixed"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "content_mixed",
+            "evidence": [
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-135",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "niche_adjacent"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "niche_adjacent",
+            "evidence": [
+              "niche",
+              "audience"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-122",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-109",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier",
+            "evidence": [
+              "hard_stop"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-133",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "hard_disqualifier",
+            "evidence": [
+              "days_inactive"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-120",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_above_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-107",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-131",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_above_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_above_range",
+            "evidence": [
+              "followers",
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-118",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-105",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-129",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-116",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "followers_below_range"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "followers_below_range",
+            "evidence": [
+              "followers",
+              "engagement_pct"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-103",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-127",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "development",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-114",
+          "expected": {
+            "decision": "disqualify",
+            "reason": "niche_mismatch"
+          },
+          "split": "development",
+          "output": {
+            "decision": "disqualify",
+            "reason": "niche_mismatch",
+            "evidence": [
+              "niche"
+            ]
+          },
+          "status": "OK"
+        },
+        {
+          "id": "CX-101",
+          "expected": {
+            "decision": "qualify",
+            "reason": "niche_fit"
+          },
+          "split": "holdout",
+          "output": {
+            "decision": "qualify",
+            "reason": "niche_fit",
+            "evidence": [
+              "niche",
+              "relevant_captions"
+            ]
+          },
+          "status": "OK"
+        }
+      ]
+    }
+  ]
+}

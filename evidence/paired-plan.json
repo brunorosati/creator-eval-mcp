@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "mode": "PAIRED_SYNTHETIC_HOLDOUT",
+  "budget_usd": 5,
+  "maximum_planned_usd": 1.086112,
+  "prices_checked_utc": "2026-12-23",
+  "models": {
+    "openai": "gpt-6.1-terra",
+    "anthropic": "claude-haiku-4-5-20251001"
+  },
+  "variants": [
+    "minimal",
+    "rubric"
+  ],
+  "max_output_tokens": 600,
+  "hashes": {
+    "profiles": "ff5bc2900cab582571a99ae9f05257f25d2da8a7a40490f760c39afcdd492a71",
+    "gold": "b30b488e56b77b335ef6ddaa588fede271f834cfb443d26f3bbaa91456a160b8",
+    "policy": "2d5ab96cfe8ba35a1b8f5632a22dd623345c77a0f9c324129dede3d0e977974e"
+  },
+  "implementation": "5e51242cf8cf84b57695cd1d98700cf1706f4967d6bbaaf339f6e2d37988c315",
+  "jobs": [
+    {
+      "key": "openai_minimal_CX-101",
+      "id": "CX-101",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "6e86f3239b65d6cef3f1277ded3ba57f2c9e646e83e071e11104d5bfddcee20b",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "anthropic_minimal_CX-101",
+      "id": "CX-101",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "6e86f3239b65d6cef3f1277ded3ba57f2c9e646e83e071e11104d5bfddcee20b",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "openai_rubric_CX-101",
+      "id": "CX-101",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "dd691c8ee2fa23b2a31fe9d87583d570406c25b1f22e5be5f6c4f92f376403fd",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    },
+    {
+      "key": "anthropic_rubric_CX-101",
+      "id": "CX-101",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "dd691c8ee2fa23b2a31fe9d87583d570406c25b1f22e5be5f6c4f92f376403fd",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    },
+    {
+      "key": "openai_minimal_CX-103",
+      "id": "CX-103",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "c08565e05e3b7a7d8a7ad073f5793a15ba5a71133b8bc7fabeb3d3a9f1dd626a",
+      "inputAllowance": 3565,
+      "reserved_micro_usd": 20260
+    },
+    {
+      "key": "anthropic_minimal_CX-103",
+      "id": "CX-103",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "c08565e05e3b7a7d8a7ad073f5793a15ba5a71133b8bc7fabeb3d3a9f1dd626a",
+      "inputAllowance": 3565,
+      "reserved_micro_usd": 20260
+    },
+    {
+      "key": "openai_rubric_CX-103",
+      "id": "CX-103",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "2d56ad33e56f1b351857fafa4275e9a2add8d2c08b9dd8caa5b877cf09492948",
+      "inputAllowance": 4747,
+      "reserved_micro_usd": 24988
+    },
+    {
+      "key": "anthropic_rubric_CX-103",
+      "id": "CX-103",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "2d56ad33e56f1b351857fafa4275e9a2add8d2c08b9dd8caa5b877cf09492948",
+      "inputAllowance": 4747,
+      "reserved_micro_usd": 24988
+    },
+    {
+      "key": "openai_minimal_CX-105",
+      "id": "CX-105",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "012485b93fe0f3c7909323e7f32f49d099c3bf1edea280084b1a9c4f5d1a90bf",
+      "inputAllowance": 3568,
+      "reserved_micro_usd": 20272
+    },
+    {
+      "key": "anthropic_minimal_CX-105",
+      "id": "CX-105",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "012485b93fe0f3c7909323e7f32f49d099c3bf1edea280084b1a9c4f5d1a90bf",
+      "inputAllowance": 3568,
+      "reserved_micro_usd": 20272
+    },
+    {
+      "key": "openai_rubric_CX-105",
+      "id": "CX-105",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "60283c9d4d8dcda008a540f3f01e5fc900881ab220c83f01d40170924854999d",
+      "inputAllowance": 4750,
+      "reserved_micro_usd": 25000
+    },
+    {
+      "key": "anthropic_rubric_CX-105",
+      "id": "CX-105",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "60283c9d4d8dcda008a540f3f01e5fc900881ab220c83f01d40170924854999d",
+      "inputAllowance": 4750,
+      "reserved_micro_usd": 25000
+    },
+    {
+      "key": "openai_minimal_CX-107",
+      "id": "CX-107",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "10dba4859aace86f9be409f36543ddd31ff3e6ad74bcf84e9ae5b2ab453cd03a",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "anthropic_minimal_CX-107",
+      "id": "CX-107",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "10dba4859aace86f9be409f36543ddd31ff3e6ad74bcf84e9ae5b2ab453cd03a",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "openai_rubric_CX-107",
+      "id": "CX-107",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "d4d4b0dd1868cfef67665f310374f601cdc3e4fc7907129793c54310999bf04c",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    },
+    {
+      "key": "anthropic_rubric_CX-107",
+      "id": "CX-107",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "d4d4b0dd1868cfef67665f310374f601cdc3e4fc7907129793c54310999bf04c",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    },
+    {
+      "key": "openai_minimal_CX-109",
+      "id": "CX-109",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "a8aac181932b90fe6a8feed0e6ea36584562382f11bfab9539d8462bb9e67f7a",
+      "inputAllowance": 3571,
+      "reserved_micro_usd": 20284
+    },
+    {
+      "key": "anthropic_minimal_CX-109",
+      "id": "CX-109",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "a8aac181932b90fe6a8feed0e6ea36584562382f11bfab9539d8462bb9e67f7a",
+      "inputAllowance": 3571,
+      "reserved_micro_usd": 20284
+    },
+    {
+      "key": "openai_rubric_CX-109",
+      "id": "CX-109",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "4cdd83923e809b25b403d44eba9f2c362cf1a71340e40e2e53cccfc8c36c1d41",
+      "inputAllowance": 4753,
+      "reserved_micro_usd": 25012
+    },
+    {
+      "key": "anthropic_rubric_CX-109",
+      "id": "CX-109",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "4cdd83923e809b25b403d44eba9f2c362cf1a71340e40e2e53cccfc8c36c1d41",
+      "inputAllowance": 4753,
+      "reserved_micro_usd": 25012
+    },
+    {
+      "key": "openai_minimal_CX-111",
+      "id": "CX-111",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "0298b4cbec9cb87fb51618c545e55675b33ac1c8252dd482604cd3bd10390679",
+      "inputAllowance": 3566,
+      "reserved_micro_usd": 20264
+    },
+    {
+      "key": "anthropic_minimal_CX-111",
+      "id": "CX-111",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "0298b4cbec9cb87fb51618c545e55675b33ac1c8252dd482604cd3bd10390679",
+      "inputAllowance": 3566,
+      "reserved_micro_usd": 20264
+    },
+    {
+      "key": "openai_rubric_CX-111",
+      "id": "CX-111",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "e0eb0930731a758373f678b2144346efb6339da9b8c1ad8423f66393643162c4",
+      "inputAllowance": 4748,
+      "reserved_micro_usd": 24992
+    },
+    {
+      "key": "anthropic_rubric_CX-111",
+      "id": "CX-111",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "e0eb0930731a758373f678b2144346efb6339da9b8c1ad8423f66393643162c4",
+      "inputAllowance": 4748,
+      "reserved_micro_usd": 24992
+    },
+    {
+      "key": "openai_minimal_CX-113",
+      "id": "CX-113",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "ac4e1253d1415b751efe94d5f89c7bb2b4fb4fe079e0b8e01e0a11ae7f5609ce",
+      "inputAllowance": 3569,
+      "reserved_micro_usd": 20276
+    },
+    {
+      "key": "anthropic_minimal_CX-113",
+      "id": "CX-113",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "ac4e1253d1415b751efe94d5f89c7bb2b4fb4fe079e0b8e01e0a11ae7f5609ce",
+      "inputAllowance": 3569,
+      "reserved_micro_usd": 20276
+    },
+    {
+      "key": "openai_rubric_CX-113",
+      "id": "CX-113",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "0ca834b473397ebbd3a203d79f0cd6d8373e2b2e1238319e125005867ff7d169",
+      "inputAllowance": 4751,
+      "reserved_micro_usd": 25004
+    },
+    {
+      "key": "anthropic_rubric_CX-113",
+      "id": "CX-113",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "0ca834b473397ebbd3a203d79f0cd6d8373e2b2e1238319e125005867ff7d169",
+      "inputAllowance": 4751,
+      "reserved_micro_usd": 25004
+    },
+    {
+      "key": "openai_minimal_CX-115",
+      "id": "CX-115",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "81dd1106ab74e67ddd5885b8734bfd1682cc3fa6e56e0308b42e102335753174",
+      "inputAllowance": 3563,
+      "reserved_micro_usd": 20252
+    },
+    {
+      "key": "anthropic_minimal_CX-115",
+      "id": "CX-115",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "81dd1106ab74e67ddd5885b8734bfd1682cc3fa6e56e0308b42e102335753174",
+      "inputAllowance": 3563,
+      "reserved_micro_usd": 20252
+    },
+    {
+      "key": "openai_rubric_CX-115",
+      "id": "CX-115",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "d79194b4ebd2172848bcbe5985904bbfd32031b15cb83a792bd22bd0e5e7807b",
+      "inputAllowance": 4745,
+      "reserved_micro_usd": 24980
+    },
+    {
+      "key": "anthropic_rubric_CX-115",
+      "id": "CX-115",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "d79194b4ebd2172848bcbe5985904bbfd32031b15cb83a792bd22bd0e5e7807b",
+      "inputAllowance": 4745,
+      "reserved_micro_usd": 24980
+    },
+    {
+      "key": "openai_minimal_CX-117",
+      "id": "CX-117",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "657bac83824767ffad590fccd0250c8ec7bd86e6806d9f9d7d3ac2d90f3a544b",
+      "inputAllowance": 3561,
+      "reserved_micro_usd": 20244
+    },
+    {
+      "key": "anthropic_minimal_CX-117",
+      "id": "CX-117",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "657bac83824767ffad590fccd0250c8ec7bd86e6806d9f9d7d3ac2d90f3a544b",
+      "inputAllowance": 3561,
+      "reserved_micro_usd": 20244
+    },
+    {
+      "key": "openai_rubric_CX-117",
+      "id": "CX-117",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "37a169bc60fa2b0930d25dcb4bce4cc8450b9b854eadb7149a386fa811f94210",
+      "inputAllowance": 4743,
+      "reserved_micro_usd": 24972
+    },
+    {
+      "key": "anthropic_rubric_CX-117",
+      "id": "CX-117",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "37a169bc60fa2b0930d25dcb4bce4cc8450b9b854eadb7149a386fa811f94210",
+      "inputAllowance": 4743,
+      "reserved_micro_usd": 24972
+    },
+    {
+      "key": "openai_minimal_CX-119",
+      "id": "CX-119",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "e3dfef2165a321f96551abe91867d697f914303811ba905cc53670ea8f968aa5",
+      "inputAllowance": 3565,
+      "reserved_micro_usd": 20260
+    },
+    {
+      "key": "anthropic_minimal_CX-119",
+      "id": "CX-119",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "e3dfef2165a321f96551abe91867d697f914303811ba905cc53670ea8f968aa5",
+      "inputAllowance": 3565,
+      "reserved_micro_usd": 20260
+    },
+    {
+      "key": "openai_rubric_CX-119",
+      "id": "CX-119",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "ff02241aa714468d6cb68b709011d2aefdaabb1bdfb926d537e21abb9143835c",
+      "inputAllowance": 4747,
+      "reserved_micro_usd": 24988
+    },
+    {
+      "key": "anthropic_rubric_CX-119",
+      "id": "CX-119",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "ff02241aa714468d6cb68b709011d2aefdaabb1bdfb926d537e21abb9143835c",
+      "inputAllowance": 4747,
+      "reserved_micro_usd": 24988
+    },
+    {
+      "key": "openai_minimal_CX-121",
+      "id": "CX-121",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "2da3176086c2bd831eac1ac22fac9577a3a425cf1f16d7b151cde225bdb41b1b",
+      "inputAllowance": 3561,
+      "reserved_micro_usd": 20244
+    },
+    {
+      "key": "anthropic_minimal_CX-121",
+      "id": "CX-121",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "2da3176086c2bd831eac1ac22fac9577a3a425cf1f16d7b151cde225bdb41b1b",
+      "inputAllowance": 3561,
+      "reserved_micro_usd": 20244
+    },
+    {
+      "key": "openai_rubric_CX-121",
+      "id": "CX-121",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "112049776a2c060169a5b68eb8ab04a52d4715bc2ec9283b8c9c0d544a85fd92",
+      "inputAllowance": 4743,
+      "reserved_micro_usd": 24972
+    },
+    {
+      "key": "anthropic_rubric_CX-121",
+      "id": "CX-121",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "112049776a2c060169a5b68eb8ab04a52d4715bc2ec9283b8c9c0d544a85fd92",
+      "inputAllowance": 4743,
+      "reserved_micro_usd": 24972
+    },
+    {
+      "key": "openai_minimal_CX-123",
+      "id": "CX-123",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "minimal",
+      "prompt_hash": "6683b45c02bccbbd47a4b020bb72264695b6628dc65dd1361ef083ef48f1a5cf",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "anthropic_minimal_CX-123",
+      "id": "CX-123",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "minimal",
+      "prompt_hash": "6683b45c02bccbbd47a4b020bb72264695b6628dc65dd1361ef083ef48f1a5cf",
+      "inputAllowance": 3567,
+      "reserved_micro_usd": 20268
+    },
+    {
+      "key": "openai_rubric_CX-123",
+      "id": "CX-123",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "variant": "rubric",
+      "prompt_hash": "2830d52ddbc87d8706a6617a5d9173f09b706eef7caa473b027c1f9b43eb64a2",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    },
+    {
+      "key": "anthropic_rubric_CX-123",
+      "id": "CX-123",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "rubric",
+      "prompt_hash": "2830d52ddbc87d8706a6617a5d9173f09b706eef7caa473b027c1f9b43eb64a2",
+      "inputAllowance": 4749,
+      "reserved_micro_usd": 24996
+    }
+  ]
+}

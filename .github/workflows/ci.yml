@@ -1,0 +1,17 @@
+name: Verify creator-eval
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm run eval
+      - run: npm run smoke
+      - run: npm ci --ignore-scripts
+      - run: npm run check:client -- stdio
+      - run: npm run check:client -- loopback
+

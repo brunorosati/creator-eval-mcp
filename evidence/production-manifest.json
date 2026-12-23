@@ -1,0 +1,17 @@
+{
+  "deployment": "dpl_DqGMwv7jNMxWS5EH5mjEJ6TP876a",
+  "archive_sha256": "642b10ff4d9bc1e77445530647895fad127eb5baa68bc3a2d1a9e16c05f78472",
+  "archived": {
+    "profiles": "779fcb869704cd637509f9fc7af408dabefd2b792e7106a3735bc86042cdc070",
+    "gold": "4bfd6d8b14a6bbc31de532f57394891f5bc965fa1485a250213b4c1ac0ba2651",
+    "policy": "33dc4adbeb2664bc642d932a579a24e9cfd91bbe2b3dca7dcdede24d2d69080a",
+    "code": "3c27d86dd1aec86345aa96254471bab086b7c2da1d3de43562511d4778790a0a"
+  },
+  "published": {
+    "profiles": "ff5bc2900cab582571a99ae9f05257f25d2da8a7a40490f760c39afcdd492a71",
+    "gold": "b30b488e56b77b335ef6ddaa588fede271f834cfb443d26f3bbaa91456a160b8",
+    "policy": "2d5ab96cfe8ba35a1b8f5632a22dd623345c77a0f9c324129dede3d0e977974e",
+    "code": "6e0c79982b439d386de642398e8659a136847fb4fd42a282e6c06b2c48ef04fd"
+  },
+  "transformation": "Removing exactly one final LF from each of the five source files in the supplied ZIP reproduces all four production digests. Code digest concatenates engine.mjs then eval.mjs."
+}

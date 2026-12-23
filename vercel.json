@@ -1,0 +1,20 @@
+{
+  "framework": null,
+  "buildCommand": "npm run eval",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/health"
+    }
+  ],
+  "functions": {
+    "api/*.mjs": {
+      "includeFiles": "{data/profiles.json,data/gold.json,data/policy.md,src/engine.mjs,src/eval.mjs}"
+    }
+  }
+}

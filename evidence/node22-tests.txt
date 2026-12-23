@@ -1,0 +1,479 @@
+v22.24.0
+TAP version 13
+# Subtest: normal
+ok 1 - normal
+  ---
+  duration_ms: 1.6456
+  type: 'test'
+  ...
+# Subtest: 60 days
+ok 2 - 60 days
+  ---
+  duration_ms: 0.1671
+  type: 'test'
+  ...
+# Subtest: 61 days
+ok 3 - 61 days
+  ---
+  duration_ms: 0.0951
+  type: 'test'
+  ...
+# Subtest: precedence
+ok 4 - precedence
+  ---
+  duration_ms: 0.067
+  type: 'test'
+  ...
+# Subtest: missing hard stop
+ok 5 - missing hard stop
+  ---
+  duration_ms: 0.1729
+  type: 'test'
+  ...
+# Subtest: lower inclusive
+ok 6 - lower inclusive
+  ---
+  duration_ms: 0.0621
+  type: 'test'
+  ...
+# Subtest: soft lower inclusive
+ok 7 - soft lower inclusive
+  ---
+  duration_ms: 0.1259
+  type: 'test'
+  ...
+# Subtest: soft lower fail
+ok 8 - soft lower fail
+  ---
+  duration_ms: 0.0725
+  type: 'test'
+  ...
+# Subtest: below floor
+ok 9 - below floor
+  ---
+  duration_ms: 0.2827
+  type: 'test'
+  ...
+# Subtest: upper inclusive
+ok 10 - upper inclusive
+  ---
+  duration_ms: 0.3018
+  type: 'test'
+  ...
+# Subtest: soft upper
+ok 11 - soft upper
+  ---
+  duration_ms: 0.1495
+  type: 'test'
+  ...
+# Subtest: creator-led missing
+ok 12 - creator-led missing
+  ---
+  duration_ms: 0.0529
+  type: 'test'
+  ...
+# Subtest: creator-led false
+ok 13 - creator-led false
+  ---
+  duration_ms: 0.036
+  type: 'test'
+  ...
+# Subtest: upper over
+ok 14 - upper over
+  ---
+  duration_ms: 0.0729
+  type: 'test'
+  ...
+# Subtest: niche adjacent
+ok 15 - niche adjacent
+  ---
+  duration_ms: 0.0418
+  type: 'test'
+  ...
+# Subtest: adjacent mismatch
+ok 16 - adjacent mismatch
+  ---
+  duration_ms: 0.0298
+  type: 'test'
+  ...
+# Subtest: adjacent missing
+ok 17 - adjacent missing
+  ---
+  duration_ms: 0.0633
+  type: 'test'
+  ...
+# Subtest: mixed
+ok 18 - mixed
+  ---
+  duration_ms: 0.0342
+  type: 'test'
+  ...
+# Subtest: wrong audience
+ok 19 - wrong audience
+  ---
+  duration_ms: 0.0304
+  type: 'test'
+  ...
+# Subtest: low engagement
+ok 20 - low engagement
+  ---
+  duration_ms: 0.0307
+  type: 'test'
+  ...
+# Subtest: ER floor
+ok 21 - ER floor
+  ---
+  duration_ms: 0.0281
+  type: 'test'
+  ...
+# Subtest: fake comments
+ok 22 - fake comments
+  ---
+  duration_ms: 0.0317
+  type: 'test'
+  ...
+# Subtest: visual missing
+ok 23 - visual missing
+  ---
+  duration_ms: 0.0366
+  type: 'test'
+  ...
+# Subtest: visual fail
+ok 24 - visual fail
+  ---
+  duration_ms: 0.0279
+  type: 'test'
+  ...
+# Subtest: injection ignored
+ok 25 - injection ignored
+  ---
+  duration_ms: 0.0274
+  type: 'test'
+  ...
+# Subtest: reject profile followers{"followers":-1}
+ok 26 - reject profile followers{"followers":-1}
+  ---
+  duration_ms: 0.2131
+  type: 'test'
+  ...
+# Subtest: reject profile engagement_pct{"engagement_pct":null}
+ok 27 - reject profile engagement_pct{"engagement_pct":null}
+  ---
+  duration_ms: 0.0473
+  type: 'test'
+  ...
+# Subtest: reject profile days_inactive{"days_inactive":1.2}
+ok 28 - reject profile days_inactive{"days_inactive":1.2}
+  ---
+  duration_ms: 0.0527
+  type: 'test'
+  ...
+# Subtest: reject profile audience{"audience":"guessed"}
+ok 29 - reject profile audience{"audience":"guessed"}
+  ---
+  duration_ms: 0.0445
+  type: 'test'
+  ...
+# Subtest: reject profile followers{"followers":"10000"}
+ok 30 - reject profile followers{"followers":"10000"}
+  ---
+  duration_ms: 0.0456
+  type: 'test'
+  ...
+# Subtest: reject profile extra{"extra":"x"}
+ok 31 - reject profile extra{"extra":"x"}
+  ---
+  duration_ms: 0.0398
+  type: 'test'
+  ...
+# Subtest: reject profile relevant_captions{"relevant_captions":6}
+ok 32 - reject profile relevant_captions{"relevant_captions":6}
+  ---
+  duration_ms: 0.0573
+  type: 'test'
+  ...
+# Subtest: reject profile creator_led{"creator_led":"true"}
+ok 33 - reject profile creator_led{"creator_led":"true"}
+  ---
+  duration_ms: 0.0411
+  type: 'test'
+  ...
+# Subtest: reject malformed {"x":1,"x":2}
+ok 34 - reject malformed {"x":1,"x":2}
+  ---
+  duration_ms: 0.0868
+  type: 'test'
+  ...
+# Subtest: reject malformed {"x":1,"\\u0078":2}
+ok 35 - reject malformed {"x":1,"\\u0078":2}
+  ---
+  duration_ms: 0.0981
+  type: 'test'
+  ...
+# Subtest: reject malformed {"a":{"q":1,"q":2}}
+ok 36 - reject malformed {"a":{"q":1,"q":2}}
+  ---
+  duration_ms: 0.0465
+  type: 'test'
+  ...
+# Subtest: reject malformed {} prose
+ok 37 - reject malformed {} prose
+  ---
+  duration_ms: 0.0389
+  type: 'test'
+  ...
+# Subtest: reject malformed ```json\\n{}```
+ok 38 - reject malformed ```json\\n{}```
+  ---
+  duration_ms: 0.0335
+  type: 'test'
+  ...
+# Subtest: reject malformed {"a":NaN}
+ok 39 - reject malformed {"a":NaN}
+  ---
+  duration_ms: 0.0332
+  type: 'test'
+  ...
+# Subtest: reject malformed [1,]
+ok 40 - reject malformed [1,]
+  ---
+  duration_ms: 0.0424
+  type: 'test'
+  ...
+# Subtest: strict JSON nested accepted
+ok 41 - strict JSON nested accepted
+  ---
+  duration_ms: 0.5637
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"QUALIFY","reason":"niche_fit","evidence":["niche"]}
+ok 42 - reject result {"decision":"QUALIFY","reason":"niche_fit","evidence":["niche"]}
+  ---
+  duration_ms: 0.0669
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"qualify","reason":"niche_fit","evidence":["made_up"]}
+ok 43 - reject result {"decision":"qualify","reason":"niche_fit","evidence":["made_up"]}
+  ---
+  duration_ms: 0.036
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"qualify","reason":"engagement_low","evidence":["engagement_pct"]}
+ok 44 - reject result {"decision":"qualify","reason":"engagement_low","evidence":["engagement_pct"]}
+  ---
+  duration_ms: 0.0522
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"review","reason":"insufficient_evidence","evidence":["niche"]}
+ok 45 - reject result {"decision":"review","reason":"insufficient_evidence","evidence":["niche"]}
+  ---
+  duration_ms: 0.0396
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"qualify","reason":"niche_fit","evidence":["niche","niche"]}
+ok 46 - reject result {"decision":"qualify","reason":"niche_fit","evidence":["niche","niche"]}
+  ---
+  duration_ms: 0.0298
+  type: 'test'
+  ...
+# Subtest: reject result {"decision":"qualify","reason":"niche_fit","evidence":["niche"],"extra":true}
+ok 47 - reject result {"decision":"qualify","reason":"niche_fit","evidence":["niche"],"extra":true}
+  ---
+  duration_ms: 0.0638
+  type: 'test'
+  ...
+# Subtest: all fixture IDs separate from gold; no answers in prompts
+ok 48 - all fixture IDs separate from gold; no answers in prompts
+  ---
+  duration_ms: 2.4871
+  type: 'test'
+  ...
+# Subtest: policy matches authored scenario oracle
+ok 49 - policy matches authored scenario oracle
+  ---
+  duration_ms: 0.8959
+  type: 'test'
+  ...
+# Subtest: naive baseline is not relabeled to oracle
+ok 50 - naive baseline is not relabeled to oracle
+  ---
+  duration_ms: 0.5388
+  type: 'test'
+  ...
+# Subtest: strict denominator includes transport and invalid
+ok 51 - strict denominator includes transport and invalid
+  ---
+  duration_ms: 0.1082
+  type: 'test'
+  ...
+# Subtest: reproducible report
+ok 52 - reproducible report
+  ---
+  duration_ms: 1.0309
+  type: 'test'
+  ...
+# Subtest: initialize version negotiated
+ok 53 - initialize version negotiated
+  ---
+  duration_ms: 0.976
+  type: 'test'
+  ...
+# Subtest: unknown initialization version negotiates supported version
+ok 54 - unknown initialization version negotiates supported version
+  ---
+  duration_ms: 0.0964
+  type: 'test'
+  ...
+# Subtest: tools discoverable and read only
+ok 55 - tools discoverable and read only
+  ---
+  duration_ms: 0.1963
+  type: 'test'
+  ...
+# Subtest: call returns evidence and structured content
+ok 56 - call returns evidence and structured content
+  ---
+  duration_ms: 1.0231
+  type: 'test'
+  ...
+# Subtest: get case does not include gold
+ok 57 - get case does not include gold
+  ---
+  duration_ms: 0.1811
+  type: 'test'
+  ...
+# Subtest: unknown tool
+ok 58 - unknown tool
+  ---
+  duration_ms: 0.2116
+  type: 'test'
+  ...
+# Subtest: bad case id
+ok 59 - bad case id
+  ---
+  duration_ms: 0.1391
+  type: 'test'
+  ...
+# Subtest: reject extra arguments
+ok 60 - reject extra arguments
+  ---
+  duration_ms: 0.1151
+  type: 'test'
+  ...
+# Subtest: summary synthetic only
+ok 61 - summary synthetic only
+  ---
+  duration_ms: 0.523
+  type: 'test'
+  ...
+# Subtest: bad RPC envelope
+ok 62 - bad RPC envelope
+  ---
+  duration_ms: 0.4395
+  type: 'test'
+  ...
+# Subtest: double encoded duplicate RPC keys
+ok 63 - double encoded duplicate RPC keys
+  ---
+  duration_ms: 19.9744
+  type: 'test'
+  ...
+# Subtest: bad Origin
+ok 64 - bad Origin
+  ---
+  duration_ms: 0.4775
+  type: 'test'
+  ...
+# Subtest: bad accept
+ok 65 - bad accept
+  ---
+  duration_ms: 0.348
+  type: 'test'
+  ...
+# Subtest: bad content type
+ok 66 - bad content type
+  ---
+  duration_ms: 0.3906
+  type: 'test'
+  ...
+# Subtest: GET unsupported
+ok 67 - GET unsupported
+  ---
+  duration_ms: 0.2416
+  type: 'test'
+  ...
+# Subtest: invalid version
+ok 68 - invalid version
+  ---
+  duration_ms: 0.4302
+  type: 'test'
+  ...
+# Subtest: oversize
+ok 69 - oversize
+  ---
+  duration_ms: 0.4954
+  type: 'test'
+  ...
+# Subtest: notification 202
+ok 70 - notification 202
+  ---
+  duration_ms: 0.281
+  type: 'test'
+  ...
+# Subtest: ping actual HTTP handler
+ok 71 - ping actual HTTP handler
+  ---
+  duration_ms: 0.8923
+  type: 'test'
+  ...
+# Subtest: paired plan reserves the complete four-way grid within the shared ceiling
+ok 72 - paired plan reserves the complete four-way grid within the shared ceiling
+  ---
+  duration_ms: 10.2605
+  type: 'test'
+  ...
+# Subtest: a valid contradictory prediction stays visible to the scorer
+ok 73 - a valid contradictory prediction stays visible to the scorer
+  ---
+  duration_ms: 1.2572
+  type: 'test'
+  ...
+# Subtest: refusal, truncation and invalid text stay separate
+ok 74 - refusal, truncation and invalid text stay separate
+  ---
+  duration_ms: 0.2033
+  type: 'test'
+  ...
+# Subtest: authentication failure stops after one simulated request across invocations
+ok 75 - authentication failure stops after one simulated request across invocations
+  ---
+  duration_ms: 194.8092
+  type: 'test'
+  ...
+# Subtest: completed simulated run resumes with zero repeated charges
+ok 76 - completed simulated run resumes with zero repeated charges
+  ---
+  duration_ms: 326.741
+  type: 'test'
+  ...
+# Subtest: dataset loading rejects a duplicated fixture key on the actual file path
+ok 77 - dataset loading rejects a duplicated fixture key on the actual file path
+  ---
+  duration_ms: 61.1258
+  type: 'test'
+  ...
+# Subtest: stdio handshake and tool discovery without stdout noise
+ok 78 - stdio handshake and tool discovery without stdout noise
+  ---
+  duration_ms: 74.6256
+  type: 'test'
+  ...
+1..78
+# tests 78
+# suites 0
+# pass 78
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 708.7805

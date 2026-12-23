@@ -1,0 +1,26 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {dispatch,handleMCP,tools} from '../src/mcp.mjs';
+const req=(m,params={},id=1)=>({jsonrpc:'2.0',id,method:m,params});
+const headers={'content-type':'application/json',accept:'application/json, text/event-stream'};
+const http=(body,h={},method='POST')=>handleMCP(new Request('https://demo.example/mcp',{method,headers:{...headers,...h},...(method==='POST'?{body}: {})}));
+test('initialize version negotiated',()=>assert.equal(dispatch(req('initialize',{protocolVersion:'2025-11-25',clientInfo:{name:'test',version:'1'},capabilities:{}})).result.protocolVersion,'2025-11-25'));
+test('unknown initialization version negotiates supported version',()=>assert.equal(dispatch(req('initialize',{protocolVersion:'2099',clientInfo:{},capabilities:{}})).result.protocolVersion,'2025-11-25'));
+test('tools discoverable and read only',()=>{assert.equal(dispatch(req('tools/list')).result.tools.length,4);assert.ok(tools.every(t=>t.annotations.readOnlyHint));});
+test('call returns evidence and structured content',()=>{const r=dispatch(req('tools/call',{name:'screen_case',arguments:{case_id:'CX-101'}})).result;assert.equal(r.isError,false);assert.equal(r.structuredContent.mode,'DETERMINISTIC_SYNTHETIC');assert.deepEqual(JSON.parse(r.content[0].text),r.structuredContent);});
+test('get case does not include gold',()=>{const p=dispatch(req('tools/call',{name:'get_case',arguments:{case_id:'CX-101'}})).result.structuredContent.profile;assert.ok(!('label'in p)&&!('expected'in p));});
+test('unknown tool',()=>assert.equal(dispatch(req('tools/call',{name:'delete',arguments:{}})).error.code,-32602));
+test('bad case id',()=>assert.equal(dispatch(req('tools/call',{name:'screen_case',arguments:{case_id:'../../.env'}})).result.isError,true));
+test('reject extra arguments',()=>assert.equal(dispatch(req('tools/call',{name:'list_cases',arguments:{token:'danger'}})).result.isError,true));
+test('summary synthetic only',()=>assert.equal(dispatch(req('tools/call',{name:'evaluation_summary',arguments:{}})).result.structuredContent.mode,'SYNTHETIC_POLICY_FIXTURES'));
+test('bad RPC envelope',()=>assert.equal(dispatch([]).error.code,-32600));
+test('double encoded duplicate RPC keys',async()=>assert.equal((await http('{"jsonrpc":"2.0","method":"ping","method":"tools/list","id":1}')).status,400));
+test('bad Origin',async()=>assert.equal((await http(JSON.stringify(req('ping')),{origin:'https://evil.example'})).status,403));
+test('bad accept',async()=>assert.equal((await http(JSON.stringify(req('ping')),{accept:'application/json'})).status,406));
+test('bad content type',async()=>assert.equal((await http('{}',{'content-type':'text/plain'})).status,415));
+test('GET unsupported',async()=>assert.equal((await http(null,{},'GET')).status,405));
+test('invalid version',async()=>assert.equal((await http('{}',{'mcp-protocol-version':'invalid'})).status,400));
+test('oversize',async()=>assert.equal((await http('x'.repeat(16001))).status,413));
+test('notification 202',async()=>assert.equal((await http(JSON.stringify({jsonrpc:'2.0',method:'notifications/initialized'}))).status,202));
+test('ping actual HTTP handler',async()=>{const r=await http(JSON.stringify(req('ping')));assert.equal(r.status,200);assert.deepEqual((await r.json()).result,{});});
+

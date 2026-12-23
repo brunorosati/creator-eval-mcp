@@ -1,0 +1,350 @@
+{
+  "timestamp": "2026-12-23T12:47:04.991Z",
+  "client": "@modelcontextprotocol/sdk",
+  "version": "1.32.3",
+  "mode": "remote",
+  "calls": {
+    "evaluation_summary": {
+      "arguments": {},
+      "response": {
+        "mode": "SYNTHETIC_POLICY_FIXTURES",
+        "warning": "Synthetic author-designed cases; policy agreement is not model accuracy or real creator prediction. No live LLM calls in this public report.",
+        "case_count": 36,
+        "hashes": {
+          "profiles": "ff5bc2900cab582571a99ae9f05257f25d2da8a7a40490f760c39afcdd492a71",
+          "gold": "b30b488e56b77b335ef6ddaa588fede271f834cfb443d26f3bbaa91456a160b8",
+          "policy": "2d5ab96cfe8ba35a1b8f5632a22dd623345c77a0f9c324129dede3d0e977974e",
+          "code": "6e0c79982b439d386de642398e8659a136847fb4fd42a282e6c06b2c48ef04fd"
+        },
+        "runs": [
+          {
+            "name": "numeric_baseline",
+            "metrics": {
+              "n": 36,
+              "correct": 16,
+              "strict_accuracy": 0.4444444444444444,
+              "reason_accuracy": 0.3888888888888889,
+              "valid_outputs": 36,
+              "schema_failures": 0,
+              "transport_failures": 0,
+              "false_qualifications": 15,
+              "macro_f1": 0.45555555555555555,
+              "confusion": {
+                "qualify": {
+                  "qualify": 5,
+                  "disqualify": 5,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "disqualify": {
+                  "qualify": 9,
+                  "disqualify": 8,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "review": {
+                  "qualify": 6,
+                  "disqualify": 0,
+                  "review": 3,
+                  "invalid": 0
+                }
+              },
+              "by_class": {
+                "qualify": {
+                  "support": 10,
+                  "precision": 0.25,
+                  "recall": 0.5,
+                  "f1": 0.3333333333333333
+                },
+                "disqualify": {
+                  "support": 17,
+                  "precision": 0.6153846153846154,
+                  "recall": 0.47058823529411764,
+                  "f1": 0.5333333333333333
+                },
+                "review": {
+                  "support": 9,
+                  "precision": 1,
+                  "recall": 0.3333333333333333,
+                  "f1": 0.5
+                }
+              }
+            },
+            "holdout": {
+              "n": 12,
+              "correct": 4,
+              "strict_accuracy": 0.3333333333333333,
+              "reason_accuracy": 0.3333333333333333,
+              "valid_outputs": 12,
+              "schema_failures": 0,
+              "transport_failures": 0,
+              "false_qualifications": 6,
+              "macro_f1": 0.33968253968253964,
+              "confusion": {
+                "qualify": {
+                  "qualify": 2,
+                  "disqualify": 2,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "disqualify": {
+                  "qualify": 3,
+                  "disqualify": 1,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "review": {
+                  "qualify": 3,
+                  "disqualify": 0,
+                  "review": 1,
+                  "invalid": 0
+                }
+              },
+              "by_class": {
+                "qualify": {
+                  "support": 4,
+                  "precision": 0.25,
+                  "recall": 0.5,
+                  "f1": 0.3333333333333333
+                },
+                "disqualify": {
+                  "support": 4,
+                  "precision": 0.3333333333333333,
+                  "recall": 0.25,
+                  "f1": 0.2857142857142857
+                },
+                "review": {
+                  "support": 4,
+                  "precision": 1,
+                  "recall": 0.25,
+                  "f1": 0.4
+                }
+              }
+            }
+          },
+          {
+            "name": "policy_baseline",
+            "metrics": {
+              "n": 36,
+              "correct": 36,
+              "strict_accuracy": 1,
+              "reason_accuracy": 1,
+              "valid_outputs": 36,
+              "schema_failures": 0,
+              "transport_failures": 0,
+              "false_qualifications": 0,
+              "macro_f1": 1,
+              "confusion": {
+                "qualify": {
+                  "qualify": 10,
+                  "disqualify": 0,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "disqualify": {
+                  "qualify": 0,
+                  "disqualify": 17,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "review": {
+                  "qualify": 0,
+                  "disqualify": 0,
+                  "review": 9,
+                  "invalid": 0
+                }
+              },
+              "by_class": {
+                "qualify": {
+                  "support": 10,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                },
+                "disqualify": {
+                  "support": 17,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                },
+                "review": {
+                  "support": 9,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                }
+              }
+            },
+            "holdout": {
+              "n": 12,
+              "correct": 12,
+              "strict_accuracy": 1,
+              "reason_accuracy": 1,
+              "valid_outputs": 12,
+              "schema_failures": 0,
+              "transport_failures": 0,
+              "false_qualifications": 0,
+              "macro_f1": 1,
+              "confusion": {
+                "qualify": {
+                  "qualify": 4,
+                  "disqualify": 0,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "disqualify": {
+                  "qualify": 0,
+                  "disqualify": 4,
+                  "review": 0,
+                  "invalid": 0
+                },
+                "review": {
+                  "qualify": 0,
+                  "disqualify": 0,
+                  "review": 4,
+                  "invalid": 0
+                }
+              },
+              "by_class": {
+                "qualify": {
+                  "support": 4,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                },
+                "disqualify": {
+                  "support": 4,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                },
+                "review": {
+                  "support": 4,
+                  "precision": 1,
+                  "recall": 1,
+                  "f1": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "get_case": {
+      "arguments": {
+        "case_id": "CX-101"
+      },
+      "response": {
+        "mode": "SYNTHETIC",
+        "profile": {
+          "id": "CX-101",
+          "followers": 35000,
+          "engagement_pct": 4,
+          "days_inactive": 10,
+          "niche": "core",
+          "relevant_captions": 2,
+          "audience": "fit",
+          "aesthetic": "clean",
+          "comment_quality": "substantive",
+          "hard_stop": "clear",
+          "creator_led": true,
+          "bio": "Fictional creator; no real identity."
+        }
+      }
+    },
+    "list_cases": {
+      "arguments": {},
+      "response": {
+        "mode": "SYNTHETIC",
+        "case_ids": [
+          "CX-101",
+          "CX-102",
+          "CX-103",
+          "CX-104",
+          "CX-105",
+          "CX-106",
+          "CX-107",
+          "CX-108",
+          "CX-109",
+          "CX-110",
+          "CX-111",
+          "CX-112",
+          "CX-113",
+          "CX-114",
+          "CX-115",
+          "CX-116",
+          "CX-117",
+          "CX-118",
+          "CX-119",
+          "CX-120",
+          "CX-121",
+          "CX-122",
+          "CX-123",
+          "CX-124",
+          "CX-126",
+          "CX-127",
+          "CX-128",
+          "CX-129",
+          "CX-130",
+          "CX-131",
+          "CX-132",
+          "CX-133",
+          "CX-134",
+          "CX-135",
+          "CX-136",
+          "CX-137"
+        ]
+      }
+    },
+    "screen_case": {
+      "arguments": {
+        "case_id": "CX-101"
+      },
+      "response": {
+        "mode": "DETERMINISTIC_SYNTHETIC",
+        "case_id": "CX-101",
+        "result": {
+          "decision": "qualify",
+          "reason": "niche_fit",
+          "evidence": [
+            "niche",
+            "relevant_captions"
+          ]
+        },
+        "evidence": [
+          {
+            "field": "niche",
+            "value": "core"
+          },
+          {
+            "field": "relevant_captions",
+            "value": 2
+          }
+        ],
+        "policy_hash": "2d5ab96cfe8ba35a1b8f5632a22dd623345c77a0f9c324129dede3d0e977974e"
+      }
+    }
+  },
+  "endpoint": "https://creator-eval-mcp.vercel.app/mcp",
+  "server": {
+    "name": "creator-eval-mcp",
+    "version": "2.0.0"
+  },
+  "tools": [
+    "evaluation_summary",
+    "get_case",
+    "list_cases",
+    "screen_case"
+  ],
+  "health": {
+    "status": "ok",
+    "version": "2.0.0",
+    "mode": "SYNTHETIC_READ_ONLY",
+    "case_count": 36
+  },
+  "report": {
+    "status": 200,
+    "tracesCompared": 72
+  },
+  "status": "PASS"
+}

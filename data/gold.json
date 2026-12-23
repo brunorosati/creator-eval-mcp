@@ -1,0 +1,254 @@
+[
+  {
+    "id": "CX-101",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-102",
+    "decision": "disqualify",
+    "reason": "engagement_suspicious",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-103",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-104",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-105",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-106",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-107",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-108",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-109",
+    "decision": "disqualify",
+    "reason": "hard_disqualifier",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-110",
+    "decision": "disqualify",
+    "reason": "followers_below_range",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-111",
+    "decision": "disqualify",
+    "reason": "content_mixed",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-112",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-113",
+    "decision": "disqualify",
+    "reason": "engagement_low",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-114",
+    "decision": "disqualify",
+    "reason": "niche_mismatch",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-115",
+    "decision": "disqualify",
+    "reason": "engagement_suspicious",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-116",
+    "decision": "disqualify",
+    "reason": "followers_below_range",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-117",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-118",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-119",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-120",
+    "decision": "disqualify",
+    "reason": "followers_above_range",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-121",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-122",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-123",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "holdout"
+  },
+  {
+    "id": "CX-124",
+    "decision": "disqualify",
+    "reason": "audience_mismatch",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-126",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-127",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-128",
+    "decision": "disqualify",
+    "reason": "aesthetic_mismatch",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-129",
+    "decision": "disqualify",
+    "reason": "followers_below_range",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-130",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-131",
+    "decision": "disqualify",
+    "reason": "followers_above_range",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-132",
+    "decision": "review",
+    "reason": "insufficient_evidence",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-133",
+    "decision": "disqualify",
+    "reason": "hard_disqualifier",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-134",
+    "decision": "disqualify",
+    "reason": "hard_disqualifier",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-135",
+    "decision": "disqualify",
+    "reason": "niche_adjacent",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-136",
+    "decision": "qualify",
+    "reason": "niche_fit",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  },
+  {
+    "id": "CX-137",
+    "decision": "disqualify",
+    "reason": "audience_mismatch",
+    "provenance": "author-designed synthetic policy scenario",
+    "split": "development"
+  }
+]

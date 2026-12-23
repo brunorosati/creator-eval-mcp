@@ -1,0 +1,7 @@
+.env*
+results/
+evidence/
+docs/
+data/legacy-*
+scripts/paired.mjs
+node_modules/
