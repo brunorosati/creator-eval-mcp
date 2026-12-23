@@ -15,17 +15,17 @@ PROMPT = ("Return only a JSON object with all these keys: " + ", ".join(FIELDS) 
 RUBRIC = (" Extract campaign totals only. A reach counts unique people; a view is a play. "
           "A contractual minimum is not an observed view count. Do not sum a subset of endorsers "
           "or use their number as campaign size. If observed views are absent the qualifier is null.")
-MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
+CPU_MODELS = ("Qwen/Qwen2.5-1.5B-Instruct", "HuggingFaceTB/SmolLM2-1.7B-Instruct")
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
-def load_cpu():
+def load_cpu(model_id):
     import torch
     from huggingface_hub import model_info
     from transformers import AutoModelForCausalLM, AutoTokenizer
-    revision = os.environ.get("MODEL_REVISION") or model_info(MODEL).sha
-    tokenizer = AutoTokenizer.from_pretrained(MODEL, revision=revision)
-    model = AutoModelForCausalLM.from_pretrained(MODEL, revision=revision, torch_dtype=torch.float32, use_safetensors=True)
+    revision = os.environ.get("MODEL_REVISION") or model_info(model_id).sha
+    tokenizer = AutoTokenizer.from_pretrained(model_id, revision=revision)
+    model = AutoModelForCausalLM.from_pretrained(model_id, revision=revision, torch_dtype=torch.float32, use_safetensors=True)
     model.eval()
     torch.set_num_threads(min(os.cpu_count() or 2, 4))
     def infer(messages):
@@ -33,9 +33,9 @@ def load_cpu():
         with torch.inference_mode():
             output = model.generate(inputs, attention_mask=torch.ones_like(inputs), do_sample=False, max_new_tokens=180)
         tokens = output[0, inputs.shape[-1]:]
-        return {"raw":tokenizer.decode(tokens, skip_special_tokens=True), "model_returned":MODEL,
+        return {"raw":tokenizer.decode(tokens, skip_special_tokens=True), "model_returned":model_id,
                 "input_tokens":int(inputs.shape[-1]), "output_tokens":int(len(tokens))}
-    return MODEL, revision, infer
+    return model_id, revision, infer
 
 def load_openai():
     model = "gpt-6.1-terra"
@@ -73,6 +73,7 @@ def score(raw, target):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--backend", choices=["cpu","openai"], default="cpu")
+    parser.add_argument("--cpu-model", choices=CPU_MODELS, default=CPU_MODELS[0])
     parser.add_argument("--output", required=True)
     parser.add_argument("--confirm-spend",action="store_true")
     args=parser.parse_args()
@@ -80,7 +81,7 @@ def main():
     if len(observations)!=3 or max(len(r["text"].encode()) for r in observations)>700: raise ValueError("Unexpected experiment size")
     if args.backend=="openai" and not args.confirm_spend: raise SystemExit("Paid execution requires --confirm-spend")
     output=Path(args.output)
-    model, revision, infer=load_cpu() if args.backend=="cpu" else load_openai()
+    model, revision, infer=load_cpu(args.cpu_model) if args.backend=="cpu" else load_openai()
     run={"time_utc":datetime.now(timezone.utc).isoformat(),"backend":args.backend,"model":model,"revision":revision,
          "input_sha256":digest((ROOT/"observations.json").read_bytes()),"gold_sha256":digest((ROOT/"expected.json").read_bytes()),
          "workflow_run":os.environ.get("GITHUB_RUN_ID"),"commit":os.environ.get("GITHUB_SHA"),"rows":[]}

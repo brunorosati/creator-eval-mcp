@@ -1,5 +1,14 @@
 name: Live campaign evidence evaluation
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: CPU model
+        type: choice
+        default: Qwen/Qwen2.5-1.5B-Instruct
+        options:
+          - Qwen/Qwen2.5-1.5B-Instruct
+          - HuggingFaceTB/SmolLM2-1.7B-Instruct
 permissions:
   contents: read
 jobs:
@@ -18,7 +27,8 @@ jobs:
       - name: Run six predictions on sourced campaign observations
         env:
           HF_HUB_DISABLE_XET: '1'
-        run: python experiments/campaigns/run.py --output campaign-run.json
+          CPU_MODEL: ${{ inputs.model }}
+        run: python experiments/campaigns/run.py --cpu-model "$CPU_MODEL" --output campaign-run.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
